@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drumkit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="drumkit">
+    <div class="waveform-visualizer" aria-label="Waveform Visualizer">
+      <div class="waveform-inner"></div>
+      <canvas id="waveform" class="waveform-canvas" aria-hidden="true"></canvas>
+    </div>
+    <div class="instrument-pads">
+      <section class="instrument-row">
+        <h2 class="instrument-label">Kick + Snare</h2>
+        <div class="buttons">
+          <button type="button" class="drum-pad" data-sound="kick" aria-label="Kick"></button>
+          <button type="button" class="drum-pad" data-sound="snare" aria-label="Snare"></button>
+        </div>
+      </section>
+      <section class="instrument-row">
+        <h2 class="instrument-label">Toms</h2>
+        <div class="buttons">
+          <button type="button" class="drum-pad" data-sound="tom-low" aria-label="Tom low"></button>
+          <button type="button" class="drum-pad" data-sound="tom-high" aria-label="Tom high"></button>
+        </div>
+      </section>
+      <section class="instrument-row">
+        <h2 class="instrument-label">Hats</h2>
+        <div class="buttons">
+          <button type="button" class="drum-pad" data-sound="hat-closed" aria-label="Closed hat"></button>
+          <button type="button" class="drum-pad" data-sound="hat-open" aria-label="Open hat"></button>
+        </div>
+      </section>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
